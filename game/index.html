@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Kart Cup</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b1e2a;height:100%;overflow:hidden;
+    font-family:"Trebuchet MS","Segoe UI",system-ui,sans-serif;color:#fff8e7}
+  #wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:8px}
+  canvas{width:min(98vw,calc(96vh*1.5));aspect-ratio:3/2;border-radius:14px;
+    box-shadow:0 18px 60px rgba(0,0,0,.55),0 0 0 3px #f4b942;cursor:pointer;background:#123}
+  #hint{font-size:14px;opacity:.85;text-align:center}
+  #hint b{color:#ffd166}
+</style>
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1200" height="800"></canvas>
+  <div id="hint"><b>WASD / arrows</b> drive &nbsp;·&nbsp; <b>Space</b> use item &nbsp;·&nbsp;
+    <b>hold mouse</b> steer toward cursor &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>M</b> mute</div>
+</div>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
